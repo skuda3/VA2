@@ -1,0 +1,2 @@
+01-18 20:14:28.799  6307  6323 I TestRunner: started: writeAndReadHistory(pef.mendelu.ecoscan.LocalDataTest)
+01-18 20:14:28.832  6307  6323 I TestRunner: finished: writeAndReadHistory(pef.mendelu.ecoscan.LocalDataTest)

@@ -1,0 +1,2 @@
+01-18 20:15:14.815  7403  7419 I TestRunner: started: testDataStoreLanguage(pef.mendelu.ecoscan.LocalDataTest)
+01-18 20:15:14.933  7403  7419 I TestRunner: finished: testDataStoreLanguage(pef.mendelu.ecoscan.LocalDataTest)

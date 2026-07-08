@@ -1,0 +1,226 @@
+01-18 20:14:51.478  6691  6707 I TestRunner: started: testInitialScreenAndBottomBar(pef.mendelu.ecoscan.NavigationTest)
+01-18 20:14:51.558  6691  6707 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+01-18 20:14:51.566  6691  6691 I mendelu.ecoscan: hiddenapi: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/TestLooperManagerCompat; (domain=app, TargetSdkVersion=36) using reflection: allowed
+01-18 20:14:51.566  6691  6691 I mendelu.ecoscan: hiddenapi: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/TestLooperManagerCompat; (domain=app, TargetSdkVersion=36) using reflection: allowed
+01-18 20:14:51.566  6691  6691 I mendelu.ecoscan: hiddenapi: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/test/espresso/base/TestLooperManagerCompat; (domain=app, TargetSdkVersion=36) using reflection: allowed
+01-18 20:14:51.568  6691  6707 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@5fbb0a6]
+01-18 20:14:51.584  6691  6707 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+01-18 20:14:51.600   592  1769 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@952465c does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+01-18 20:14:51.610  1144  1144 W SplitSelectStateCtor: Missing session instanceIds
+01-18 20:14:51.610  1144  1144 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+01-18 20:14:51.614  1144  1144 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=100, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=pef.mendelu.ecoscan/.MainActivity }
+01-18 20:14:51.615   413   413 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-18 20:14:51.627   444   524 W IPCThreadState: Sending oneway calls to frozen process.
+01-18 20:14:51.638  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: PRE_ON_CREATE
+01-18 20:14:51.638  6691  6691 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+01-18 20:14:51.660  1144  1533 D EGL_emulation: app_time_stats: avg=57.47ms min=3.27ms max=1193.71ms count=23
+01-18 20:14:51.742  1144  1533 D EGL_emulation: app_time_stats: avg=30020.23ms min=2.41ms max=419853.03ms count=14
+01-18 20:14:51.755   592  4124 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+01-18 20:14:51.755   592  4124 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-18 20:14:51.796  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: CREATED
+01-18 20:14:51.796  6691  6691 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=pef.mendelu.ecoscan.MainActivity@afda7ad
+01-18 20:14:51.797  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: STARTED
+01-18 20:14:51.797  6691  6691 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=pef.mendelu.ecoscan.MainActivity@afda7ad
+01-18 20:14:51.798  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: RESUMED
+01-18 20:14:51.799  6691  6691 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=pef.mendelu.ecoscan.MainActivity@afda7ad
+01-18 20:14:51.807  6691  6691 W HWUI    : Unknown dataspace 0
+01-18 20:14:51.989  6691  6691 I mendelu.ecoscan: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=36) using reflection: allowed
+01-18 20:14:52.003  1144  1144 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+01-18 20:14:52.016  1144  1144 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+01-18 20:14:52.048  6691  6695 I mendelu.ecoscan: Compiler allocated 5098KB to compile void android.view.ViewRootImpl.performTraversals()
+01-18 20:14:52.131  1551  1551 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.api.signin.service.START pkg=com.google.android.gms }
+01-18 20:14:52.133  1551  1551 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.api.signin.service.START pkg=com.google.android.gms }
+01-18 20:14:52.249   413   578 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=0
+01-18 20:14:52.249   413   578 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (1621 us)
+01-18 20:14:52.250   413   579 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=6691
+01-18 20:14:52.250   413   579 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (1132 us)
+01-18 20:14:52.250   413   579 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=6691
+01-18 20:14:52.250   413   579 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (332 us)
+01-18 20:14:52.250   413   578 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=0
+01-18 20:14:52.250   413   578 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (508 us)
+01-18 20:14:52.251   413   579 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=6691
+01-18 20:14:52.251   413   579 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (703 us)
+01-18 20:14:52.251   413   578 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=0
+01-18 20:14:52.251   413   578 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (1122 us)
+01-18 20:14:52.252  6691  6709 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+01-18 20:14:52.252  6691  6709 I EGL_emulation: Opening libGLESv2_emulation.so
+01-18 20:14:52.260  6691  6709 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+01-18 20:14:52.260  6691  6709 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-18 20:14:52.277   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-18 20:14:52.277  6691  6709 I Gralloc4: mapper 4.x is not supported
+01-18 20:14:52.368   592   661 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10221 pid=0
+01-18 20:14:52.368   592   661 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10221 => denied (116 us)
+01-18 20:14:52.368   592   661 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10221 pid=0
+01-18 20:14:52.368   592   661 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10221 => denied (20 us)
+01-18 20:14:52.368   592   661 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10221 pid=0
+01-18 20:14:52.368   592   661 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10221 => denied (7 us)
+01-18 20:14:52.369  6691  6691 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+01-18 20:14:52.371   592   611 I ActivityTaskManager: Displayed pef.mendelu.ecoscan/.MainActivity for user 0: +772ms
+01-18 20:14:52.376  1144  1144 D BaseDepthController: setSurface:
+01-18 20:14:52.376  1144  1144 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+01-18 20:14:52.376  1144  1144 D BaseDepthController: 	mSurface: null
+01-18 20:14:52.376  1144  1144 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+01-18 20:14:52.377  1144  1144 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+01-18 20:14:52.377  1144  1144 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:4)
+01-18 20:14:52.377  1144  1144 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:1)
+01-18 20:14:52.377  1144  1144 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:34)
+01-18 20:14:52.379  1144  1144 D StatsLog: LAUNCHER_ONSTOP
+01-18 20:14:52.380  1144  1144 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+01-18 20:14:52.381  1144  1600 D OneSearchSuggestProvider: Shut down the binder channel
+01-18 20:14:52.385  1056  2147 I FontLog : (REDACTED) Received query %s, URI %s
+01-18 20:14:52.385  1056  2147 I FontLog : (REDACTED) Query [%s] resolved to %s
+01-18 20:14:52.392  1056  2147 I FontLog : (REDACTED) Fetch %s end status %s
+01-18 20:14:52.395  1551  1852 W Auth.Api.SignIn: [Service,SignInChimeraService] **************************** WARNING ***************************
+01-18 20:14:52.395  1551  1852 W Auth.Api.SignIn: You are using the deprecated legacy Google Sign-In APIs from
+01-18 20:14:52.395  1551  1852 W Auth.Api.SignIn: play-services-auth SDK. Please migrate to the Credential Manager
+01-18 20:14:52.395  1551  1852 W Auth.Api.SignIn: APIs, see https://goo.gle/gsi-migration.
+01-18 20:14:52.395  1551  1852 W Auth.Api.SignIn: ****************************************************************
+01-18 20:14:52.397  1056  4929 W PhBaseOp: Phenotype API error. Event: # hsop@4d62813d, EventCode: COMMIT_CONFIG [CONTEXT service_id=51 ]
+01-18 20:14:52.397  1056  4929 W PhBaseOp: enox: 29537: Stale snapshot for com.google.android.gms.signin(new configuration available)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at enqv.d(:com.google.android.gms@254730035@25.47.30 (260400-833691957):53)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at enqv.b(:com.google.android.gms@254730035@25.47.30 (260400-833691957):43)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at enqu.i(:com.google.android.gms@254730035@25.47.30 (260400-833691957):3)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at enqq.h(:com.google.android.gms@254730035@25.47.30 (260400-833691957):31)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at enqq.f(:com.google.android.gms@254730035@25.47.30 (260400-833691957):13)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at coag.fB(:com.google.android.gms@254730035@25.47.30 (260400-833691957):1)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at coak.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):118)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at gjql.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):19)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at bden.c(:com.google.android.gms@254730035@25.47.30 (260400-833691957):50)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at bden.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):73)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1154)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:652)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at bdke.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):8)
+01-18 20:14:52.397  1056  4929 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1563)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29537 [CONTEXT service_id=51 ]
+01-18 20:14:52.397  1056  4929 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.signin(new configuration available), resolution=null}]
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at enqq.h(:com.google.android.gms@254730035@25.47.30 (260400-833691957):61)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at enqq.f(:com.google.android.gms@254730035@25.47.30 (260400-833691957):13)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at coag.fB(:com.google.android.gms@254730035@25.47.30 (260400-833691957):1)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at coak.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):118)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at gjql.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):19)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at bden.c(:com.google.android.gms@254730035@25.47.30 (260400-833691957):50)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at bden.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):73)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1154)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:652)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at bdke.run(:com.google.android.gms@254730035@25.47.30 (260400-833691957):8)
+01-18 20:14:52.397  1056  4929 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1563)
+01-18 20:14:52.398  1056  2147 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+01-18 20:14:52.401  1056  2147 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+01-18 20:14:52.405   592   709 I ImeTracker: pef.mendelu.ecoscan:1993e520: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-18 20:14:52.406   592   709 I ImeTracker: pef.mendelu.ecoscan:1993e520: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-18 20:14:52.411  1323  1323 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2092
+01-18 20:14:52.412  1323  1323 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+01-18 20:14:52.413  1323  1323 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1349 onStartInput(EditorInfo{EditorInfo{packageName=pef.mendelu.ecoscan, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-18 20:14:52.414  1323  1323 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+01-18 20:14:52.455   592   663 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@b071efb does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+01-18 20:14:52.460   592   614 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@b071efb does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+01-18 20:14:52.461  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: PAUSED
+01-18 20:14:52.461  6691  6691 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=pef.mendelu.ecoscan.MainActivity@afda7ad
+01-18 20:14:52.461  1144  1144 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=101, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=pef.mendelu.ecoscan.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+01-18 20:14:52.465   413   413 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-18 20:14:52.471   368   368 D Zygote  : Forked child process 6726
+01-18 20:14:52.497  6726  6726 I lu.ecoscan.test: Late-enabling -Xcheck:jni
+01-18 20:14:52.525   839  1033 D EGL_emulation: app_time_stats: avg=52494.07ms min=52494.07ms max=52494.07ms count=1
+01-18 20:14:52.525  6726  6726 I lu.ecoscan.test: Using CollectorTypeCMC GC.
+01-18 20:14:52.529   417   485 I adbd    : jdwp connection from 6726
+01-18 20:14:52.533   389   507 I RanchuHwc: logCompositionFallbackIfChanged: layer 54 CompositionType fallback from 3 to 1
+01-18 20:14:52.539  6726  6726 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+01-18 20:14:52.594  6726  6726 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+01-18 20:14:52.597  6726  6726 D nativeloader: Configuring clns-7 for other apk /system/framework/android.test.mock.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~6VfFyb5x5-M0-fEK5hqBMw==/pef.mendelu.ecoscan.test-aRYBhyhUhRpHI4urgiwfSg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/pef.mendelu.ecoscan.test
+01-18 20:14:52.598  6726  6726 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+01-18 20:14:52.600  6726  6726 D nativeloader: Configuring clns-8 for other apk /system/framework/android.test.runner.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~6VfFyb5x5-M0-fEK5hqBMw==/pef.mendelu.ecoscan.test-aRYBhyhUhRpHI4urgiwfSg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/pef.mendelu.ecoscan.test
+01-18 20:14:52.617  6726  6726 D nativeloader: Configuring clns-9 for other apk /data/app/~~6VfFyb5x5-M0-fEK5hqBMw==/pef.mendelu.ecoscan.test-aRYBhyhUhRpHI4urgiwfSg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~6VfFyb5x5-M0-fEK5hqBMw==/pef.mendelu.ecoscan.test-aRYBhyhUhRpHI4urgiwfSg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/pef.mendelu.ecoscan.test
+01-18 20:14:52.632  6726  6726 V GraphicsEnvironment: Currently set values for:
+01-18 20:14:52.632  6726  6726 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+01-18 20:14:52.632  6726  6726 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+01-18 20:14:52.632  6726  6726 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+01-18 20:14:52.632  6726  6726 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+01-18 20:14:52.669   444   524 W IPCThreadState: Sending oneway calls to frozen process.
+01-18 20:14:52.691   839   920 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@b77646b
+01-18 20:14:52.694   592   938 W InputManager-JNI: Input channel object '7e2cf6d Splash Screen pef.mendelu.ecoscan (client)' was disposed without first being removed with the input manager!
+01-18 20:14:52.697  6726  6726 W HWUI    : Unknown dataspace 0
+01-18 20:14:52.713  1144  1144 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=96, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+01-18 20:14:52.726   413   579 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10222 pid=0
+01-18 20:14:52.727   413   579 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10222 => denied (771 us)
+01-18 20:14:52.727   413   493 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10222 pid=6726
+01-18 20:14:52.727   413   493 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10222 => denied (248 us)
+01-18 20:14:52.727   413   493 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10222 pid=6726
+01-18 20:14:52.727   413   493 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10222 => denied (49 us)
+01-18 20:14:52.727   413   579 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10222 pid=0
+01-18 20:14:52.727   413   579 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10222 => denied (785 us)
+01-18 20:14:52.728   413   493 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10222 pid=6726
+01-18 20:14:52.728   413   493 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10222 => denied (741 us)
+01-18 20:14:52.728   413   579 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10222 pid=0
+01-18 20:14:52.728   413   579 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10222 => denied (570 us)
+01-18 20:14:52.730  6726  6741 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+01-18 20:14:52.731  6726  6741 I EGL_emulation: Opening libGLESv2_emulation.so
+01-18 20:14:52.739  6726  6741 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+01-18 20:14:52.740  6726  6741 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-18 20:14:52.746   592   742 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+01-18 20:14:52.760   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-18 20:14:52.760  6726  6741 I Gralloc4: mapper 4.x is not supported
+01-18 20:14:52.777   592   663 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10222 pid=0
+01-18 20:14:52.777   592   663 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10222 => denied (89 us)
+01-18 20:14:52.777   592   663 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10222 pid=0
+01-18 20:14:52.777   592   663 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10222 => denied (8 us)
+01-18 20:14:52.777   592   663 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10222 pid=0
+01-18 20:14:52.777   592   663 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10222 => denied (5 us)
+01-18 20:14:52.789  1144  1144 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+01-18 20:14:52.795  1144  1144 D BaseDepthController: setSurface:
+01-18 20:14:52.795  1144  1144 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+01-18 20:14:52.795  1144  1144 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xebf766
+01-18 20:14:52.805  1144  1144 D StatsLog: LAUNCHER_ONRESUME
+01-18 20:14:52.813  1144  1189 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+01-18 20:14:52.813   592  1603 W AppSearchIcing: status-util.h:31: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2170)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:67)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 4f0c6d97fedfeb188facdc8d348fad8754c0a85bd85de08d3c018e31b5aefe51:144)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 4f0c6d97fedfeb188facdc8d348fad8754c0a85bd85de08d3c018e31b5aefe51:1)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 4f0c6d97fedfeb188facdc8d348fad8754c0a85bd85de08d3c018e31b5aefe51:22)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:28)
+01-18 20:14:52.817  1144  1600 D OneSearchSuggestProvider: 	... 8 more
+01-18 20:14:52.819  1144  1600 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@dc8bb00
+01-18 20:14:52.820  1410  1727 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+01-18 20:14:52.820  1410  1727 I AiAiEcho: EchoTargets:
+01-18 20:14:52.820  1410  1727 I AiAiEcho: Filtered by AiAi flag check:
+01-18 20:14:52.820  1410  1727 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+01-18 20:14:52.822  1410  1727 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+01-18 20:14:52.822  1410  1727 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-18 20:14:52.829  1410  1727 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-18 20:14:52.832  1144  1144 D SsBaseTemplateCard: No text view can be set up
+01-18 20:14:52.832  1144  1144 D SsBaseTemplateCard: Passed-in item info is null
+01-18 20:14:52.832  1144  1144 D SsBaseTemplateCard: Passed-in item info is null
+01-18 20:14:52.832  1144  1144 D SsBaseTemplateCard: Passed-in item info is null
+01-18 20:14:52.832  1144  1144 I SsBaseTemplateCard: Secondary card pane is null
+01-18 20:14:52.836  6691  6691 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+01-18 20:14:52.843  1144  1144 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+01-18 20:14:52.843  1144  1144 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:22)
+01-18 20:14:52.843  1144  1144 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:11)
+01-18 20:14:52.843  1144  1144 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 2855a437b73635ce9cad76b9289087e631bbb67fc90008a0da13d343a00e5041:735)
+01-18 20:14:52.862  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: STOPPED
+01-18 20:14:52.862  6691  6691 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=pef.mendelu.ecoscan.MainActivity@afda7ad
+01-18 20:14:52.875  6420  6420 I esbt    : (REDACTED) Created gRPC endpoint for service %s
+01-18 20:14:52.879  1144  1533 D EGL_emulation: app_time_stats: avg=34.43ms min=1.16ms max=744.62ms count=25
+01-18 20:14:52.881  6691  6691 D LifecycleMonitor: Lifecycle status change: pef.mendelu.ecoscan.MainActivity@afda7ad in: DESTROYED
+01-18 20:14:52.881  6691  6691 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+01-18 20:14:52.882  6691  6691 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@df9d0a
+01-18 20:14:52.882   389   507 I RanchuHwc: logCompositionFallbackIfChanged: layer 57 CompositionType fallback from 2 to 1
+01-18 20:14:52.882   389   507 I RanchuHwc: logCompositionFallbackIfChanged: layer 58 CompositionType fallback from 2 to 1
+01-18 20:14:52.884  6691  6707 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@5fbb0a6]
+01-18 20:14:52.891   592   709 I ImeTracker: com.google.android.apps.nexuslauncher:ffe72b76: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-18 20:14:52.891   592   709 I ImeTracker: com.google.android.apps.nexuslauncher:ffe72b76: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-18 20:14:52.891   592   663 W InputManager-JNI: Input channel object 'ab11be4 pef.mendelu.ecoscan/pef.mendelu.ecoscan.MainActivity (client)' was disposed without first being removed with the input manager!
+01-18 20:14:52.899  6691  6707 I TestRunner: finished: testInitialScreenAndBottomBar(pef.mendelu.ecoscan.NavigationTest)

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EcoScan</string>
+    <string name="bin_bio">Bio odpad</string>
+    <string name="bin_general">Směsný odpad</string>
+    <string name="bin_glass">Sklo</string>
+    <string name="bin_metal">Kovy</string>
+    <string name="bin_paper">Papír</string>
+    <string name="bin_plastic">Plasty</string>
+    <string name="current_version">Aktuální verze:</string>
+    <string name="delete_account">Smazat účet</string>
+    <string name="history">Historie</string>
+    <string name="label_bottle">Láhev</string>
+    <string name="label_paper">Papír</string>
+    <string name="label_room">Místnost</string>
+    <string name="language">Jazyk:</string>
+    <string name="map">Mapa</string>
+    <string name="name">Jméno:</string>
+    <string name="no_history">Zatím žádná historie. Začněte skenovat!</string>
+    <string name="permissions_required">K použití této funkce jsou vyžadována oprávnění</string>
+    <string name="point_camera">Namiřte na odpad a vyfoťte ho</string>
+    <string name="profile">Profil</string>
+    <string name="result_incorrect">Výsledek může být někdy nepřesný.</string>
+    <string name="scan">Skenovat</string>
+    <string name="scanned_on">Naskenováno %s</string>
+    <string name="sign_out">Odhlásit se</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_mode">Režim:</string>
+    <string name="total_scans">Celkem naskenováno:</string>
+    <string name="where_to_place">Kam to patří:</string>
+</resources>

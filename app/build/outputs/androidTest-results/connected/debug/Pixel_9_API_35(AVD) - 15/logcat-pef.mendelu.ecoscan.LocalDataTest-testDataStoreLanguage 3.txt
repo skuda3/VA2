@@ -1,0 +1,3 @@
+01-18 20:14:28.670  6307  6323 I TestRunner: started: testDataStoreLanguage(pef.mendelu.ecoscan.LocalDataTest)
+01-18 20:14:28.690   592   742 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+01-18 20:14:28.795  6307  6323 I TestRunner: finished: testDataStoreLanguage(pef.mendelu.ecoscan.LocalDataTest)

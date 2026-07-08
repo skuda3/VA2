@@ -1,0 +1,133 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-01-18T19:14:32.919700Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 2
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "LocalDataTest"
+    test_package: "pef.mendelu.ecoscan"
+    test_method: "testDataStoreLanguage"
+    start_time {
+      seconds: 1768763672
+      nanos: 152000000
+    }
+    end_time {
+      seconds: 1768763672
+      nanos: 300000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/logcat-pef.mendelu.ecoscan.LocalDataTest-testDataStoreLanguage.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "LocalDataTest"
+    test_package: "pef.mendelu.ecoscan"
+    test_method: "writeAndReadHistory"
+    start_time {
+      seconds: 1768763672
+      nanos: 312000000
+    }
+    end_time {
+      seconds: 1768763672
+      nanos: 314000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/logcat-pef.mendelu.ecoscan.LocalDataTest-writeAndReadHistory.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/Users/skucius/Desktop/VA2 GIT/app/build/outputs/androidTest-results/connected/debug/Pixel_9_API_35(AVD) - 15/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

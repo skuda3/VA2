@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_map.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_scan.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_scan.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/xml_backup_rules.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_launcher_background.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_profile.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/xml_data_extraction_rules.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_login_background.png.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/login_background.png"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_history.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_app_logo.png.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/app_logo.png"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_google.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_google.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/raw_map_style_dark.json.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/raw/map_style_dark.json"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/drawable_placeholder_living_room.xml.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/drawable/placeholder_living_room.xml"
+    },
+    {
+        "merged": "pef.mendelu.ecoscan.app-debug-88:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "pef.mendelu.ecoscan.app-main-90:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    }
+]

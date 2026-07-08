@@ -1,0 +1,1093 @@
+-- Merging decision tree log ---
+meta-data#com.google.android.geo.API_KEY
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:22:9-24:47
+	android:value
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:24:13-44
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:23:13-58
+manifest
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:2:1-39:12
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:2:1-39:12
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:2:1-39:12
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:2:1-39:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/09762f5e9c449e3191e1af57c7397e0e/transformed/hilt-navigation-compose-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/bc620d1767795ecdc6d49c42c40cf959/transformed/hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/de67a4f8ceb9400291453c57ec6a0aea/transformed/hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/63fab82fd0aa1041632e4d4a4455536d/transformed/hilt-android-2.57.1/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/a8d3fbd74aef80ea7f9d3e8333b2d0c9/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0cb69f9df162ed7eb45b69be7683317c/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b39cca5aa646efcbd6ed1d8c02ece6e2/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0b31f319d2866965e4fefe461d33381d/transformed/navigation-ui-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e19b581aa0971674ad9c8cbc8602742/transformed/navigation-ui-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b9cf5d496298d648e168cade79fe11c5/transformed/navigation-fragment-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1cf7c81fd2d853b4745229a7bff1f84b/transformed/navigation-fragment-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.maps.android:maps-compose-widgets:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/b05948a093ac901fff7b30a58f334f58/transformed/maps-compose-widgets-6.12.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.maps.android:maps-compose-utils:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/e4f97b8e0b9f54ce91d053c9508e20a3/transformed/maps-compose-utils-6.12.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.maps.android:maps-utils-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/706536ea9bd6ee4f83a6988f7d8dff67/transformed/maps-utils-ktx-5.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.camera:camera-video:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/66469a769aaa0dfbafc45b51ad87a61f/transformed/camera-video-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/b2a9c5211e4e275c67cec1ecce5f123f/transformed/camera-lifecycle-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/7cc3c1cd41b0d4fbaa2811802404ace2/transformed/camera-view-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.mlkit:image-labeling-default-common:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/50b51119a92f68b76780a6c943deffd0/transformed/image-labeling-default-common-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:image-labeling-common:18.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8a66091a0a12e9a89dfb9c925ddb2d1/transformed/image-labeling-common-18.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:2:1-20:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.android.material:material:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/e2a4d0adbe18e5dcb92c506ab6ef2a22/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/d88040f85b1fd89e45b9a9626945459e/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/dbaf347d3ad94687d43d1c628e3dfd4d/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/280085e5185f47551a0a720ad750af3d/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/fa9548dfaceb2bbecefab7dd9fc365b5/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/8be6b4dd2163f532b24fd032cf2f9959/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.maps.android:maps-compose:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/72604a113ceabb180a518b142aee4ed4/transformed/maps-compose-6.12.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.maps.android:maps-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/5f5696bd540a0c47e27ebabe57082de1/transformed/maps-ktx-5.2.0/AndroidManifest.xml:18:1-23:12
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:16:1-35:12
+MERGED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/4e8d7003d317d8482da3e5e505f27ab0/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/6bcd1080b45cd23fc434886c6a8e7efb/transformed/play-services-location-21.3.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/skucius/.gradle/caches/8.13/transforms/e0d52b3e62d9627714487ceb65dff187/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /Users/skucius/.gradle/caches/8.13/transforms/0309495199b74ba508e02e0ff69613d8/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7555150529683079de0b98dcdc3f0ba8/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/skucius/.gradle/caches/8.13/transforms/86a312aa99882e8691708f6d6cd5025d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e85af5c85f75bbdb6b93b856bc915dc1/transformed/vision-interfaces-16.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/skucius/.gradle/caches/8.13/transforms/f7fca9314c18b79a4a83d34cb88e7b71/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9c65fbf57d140b216992c1ea4f5a8d2d/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/7f56939c8fec22ddebb8ddf09feacbad/transformed/room-ktx-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/b1349a29ec47d68791344da99ce00333/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7a6575f616398956089816b661112f0b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/62a84f7291d85f5ba061cdbd859f1ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8b149673f382c8da3f69ac32a317c86/transformed/loader-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/04c4767ea3b923c9dd8353c85ce99155/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e787fdba56444d1250238e51560e3bb4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/0ad0adcf5155c0f4a9dd6f750d4888d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/e41c0b1705624541878a2945f5111118/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/6c10e41f2d7ddd7b0c64204f0683b660/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/5f8fe16eecafad1025cc3ea775239da7/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/80fb225183cd46d45a37f146f8afd9c5/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/495c27b23c35341891a05adfcf38a84c/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/skucius/.gradle/caches/8.13/transforms/2f1ba74d2a73cd732f6c5d1e5cdd282d/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-ripple-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/b56c817f74b26723f8226f7358db8025/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4d4d27c7ed4420957060078e4d2bd002/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/dde4e3915992464c25e1572b13a6e2f6/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4222a6c6f6dd7632dcbe382103a1f63a/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/06464e9bf83e2e9e9ea861e1de21dde3/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d40cb254706cdd452bb4c82be4f48cac/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/723fbdb5178c58e9adcbe14275d20cbd/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1882f99b90bdc3af39ad83a0121e4d5b/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/74da7dd5482e44c32778b09e18233658/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/81336314c411e15cd418ba74f15ab80e/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/aa962352ff122f66082dd11075e6e42c/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/e741c8ff01144a534b96c3cfa9f6a069/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/7e0e1c38cb075f258ab37de9d160183d/transformed/lifecycle-viewmodel-savedstate-2.9.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/01e37f21d2955a0fe6d42a475149d498/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0a1e312739997b0aacfb0f965d562dd3/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/ec498acc6406913ee06907af6bbf0941/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/143e30bf68b6aa58f4b86c3b95847090/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/55216611d90fb4445a42ff3208fbb2c5/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/be99832b5d10cd77336f7365d526fc75/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/507b810d086f025541db25931809c461/transformed/activity-ktx-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/8cbb1194507331c97ddbd4956667a503/transformed/savedstate-ktx-1.3.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/ed7ddae78f56071a642f4e9528c949ca/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/87cac526c81f59a8f75a09005bc55e48/transformed/savedstate-1.3.3/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/11bd76565a7a0c67c8c84e6744b1b324/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/29eb2c280199321b0b945c412652bcb6/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/8667abd224ba7b3f7846a4036e84b2c6/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/9e3352c4fc31b056b4425e6a8f79dc15/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/bb6835ef0b73693dd918143d18955c20/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/d27c10dbdf278a94dee5521be759aa60/transformed/material/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/da517efeca372cdfb27b8f51a5be0c59/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/3dab2dd41634d08e44bdf5b5dba9662f/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/ab7311123bb3b296552984b05ec36643/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/a9372574866bb36aabf8a189e6b938e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/953cd8a04b0b3216baf635f667500128/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/aa57773713093f8a8f284a23fb656fd0/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/58b081cc3ac039484274a4eb2f77dbc8/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/23184aaa7ffd88ba75a23c3826880924/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/3e1859070100f0e03ea008c90b4d0928/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/8223a709c522b6c77135ac3cdd0c1401/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/fdb4128b2ff596d05fe03af02a79d5bc/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e881c887586ecd0522a12f296477eda/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/e11d3d614ed95e4128130558a25d78ee/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d9014b513b149b6230eede938686d44b/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/85a9ac058f7a04d53ae3736cb665d284/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/dd582d598356d5f43b00a1bb62f42b7c/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/4645743cc2e73f7fb7e68bd98c8dfff1/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/bb5b231aed6de063f06c37d2bc5771a1/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/skucius/.gradle/caches/8.13/transforms/0093898ed345f60157059b82c255aca9/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/48820001144d2d61b8b4ef9b6ea68292/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/31d0aeb35f160de56c3c3e37140d74f8/transformed/activity-1.11.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/c2f69eca8a05dbc6febc3be22b919b95/transformed/activity-compose-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/a9212e7b9fe176b98922f45fb77a18f5/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/185564ae84885004cdf67877585ea1a7/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/f4e589cb93b26af9fafb1be436223d38/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8eab73b160126d8ab4dcc80c6d421aa2/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b9caac25dd4a9301f1d7de9e178e5794/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/bd0b3cff39375e334c3ff20a966ffea9/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/c84b4e8ed24f2469ad622134f562f097/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c0efd7e827543d9a8659e1c8f743e868/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/skucius/.gradle/caches/8.13/transforms/653ec9400203e2555735b05d76805b52/transformed/transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8fbda962b7226e6435a085b4735e04ce/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/176f9567a84987cfdaf1cbcf1fe1eab1/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/d849e36c9fbf88fad896bbb15bf47914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.databinding:viewbinding:8.8.2] /Users/skucius/.gradle/caches/8.13/transforms/9b6c43a6e7f8e7a28383f2be90575d8b/transformed/viewbinding-8.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/bff6efbf2551374b26f1793d4d8c7c40/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/skucius/.gradle/caches/8.13/transforms/ca2b652001b93924e3dc23f396ec1417/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4716f52104bfff1d7e982214162351b8/transformed/firebase-components-18.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0d0da27f003e8e0580c8e453710641d8/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/89e2391a7f90bf0e945c6ee7ae77dff8/transformed/sqlite-framework/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/c90e0f61f4cf1f28d06ec78ee9ca2f6b/transformed/sqlite/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/774629949a8d2eefe89291525dd5c64f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/skucius/.gradle/caches/8.13/transforms/90a8ae1f5467f4dde70445cb4b4a6f44/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/cecd1b9d7ec7267bb17025c3fea15270/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0dfc8c257371ffd527aa48132a517f3b/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/d195ac19c14b512cf98c40f871329dfa/transformed/dagger-lint-aar-2.57.1/AndroidManifest.xml:16:1-19:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/skucius/.gradle/caches/8.13/transforms/689ee770681daf03fe98a8e82ab38e0a/transformed/image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.camera
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:5-85
+	android:required
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:58-82
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:19-57
+uses-permission#android.permission.CAMERA
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:6:5-65
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:6:22-62
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:8:22-78
+uses-permission#android.permission.INTERNET
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:9:5-67
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:8:5-67
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:21:5-66
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:21:5-66
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:9:22-64
+application
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:11:5-37:19
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:11:5-37:19
+MERGED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:10:5-18:19
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:10:5-18:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.material:material:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:31:5-34:19
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:31:5-34:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:28:5-73:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/6bcd1080b45cd23fc434886c6a8e7efb/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/6bcd1080b45cd23fc434886c6a8e7efb/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7555150529683079de0b98dcdc3f0ba8/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7555150529683079de0b98dcdc3f0ba8/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/skucius/.gradle/caches/8.13/transforms/86a312aa99882e8691708f6d6cd5025d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/skucius/.gradle/caches/8.13/transforms/86a312aa99882e8691708f6d6cd5025d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/skucius/.gradle/caches/8.13/transforms/f7fca9314c18b79a4a83d34cb88e7b71/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/skucius/.gradle/caches/8.13/transforms/f7fca9314c18b79a4a83d34cb88e7b71/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9c65fbf57d140b216992c1ea4f5a8d2d/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9c65fbf57d140b216992c1ea4f5a8d2d/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/skucius/.gradle/caches/8.13/transforms/0093898ed345f60157059b82c255aca9/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/skucius/.gradle/caches/8.13/transforms/0093898ed345f60157059b82c255aca9/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/d849e36c9fbf88fad896bbb15bf47914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/d849e36c9fbf88fad896bbb15bf47914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/skucius/.gradle/caches/8.13/transforms/689ee770681daf03fe98a8e82ab38e0a/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/skucius/.gradle/caches/8.13/transforms/689ee770681daf03fe98a8e82ab38e0a/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:19:9-35
+	android:label
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:17:9-41
+	android:fullBackupContent
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:15:9-54
+	android:roundIcon
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:18:9-54
+	android:icon
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:16:9-43
+	android:allowBackup
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:13:9-35
+	android:theme
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:20:9-45
+	android:dataExtractionRules
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:14:9-65
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:12:9-43
+activity#pef.mendelu.ecoscan.MainActivity
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:26:9-36:20
+	android:label
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:29:13-45
+	android:exported
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:28:13-36
+	android:theme
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:30:13-54
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:27:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:31:13-35:29
+action#android.intent.action.MAIN
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:32:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:34:17-77
+	android:name
+		ADDED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:34:27-74
+uses-sdk
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/09762f5e9c449e3191e1af57c7397e0e/transformed/hilt-navigation-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/09762f5e9c449e3191e1af57c7397e0e/transformed/hilt-navigation-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/bc620d1767795ecdc6d49c42c40cf959/transformed/hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/bc620d1767795ecdc6d49c42c40cf959/transformed/hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/de67a4f8ceb9400291453c57ec6a0aea/transformed/hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/de67a4f8ceb9400291453c57ec6a0aea/transformed/hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/63fab82fd0aa1041632e4d4a4455536d/transformed/hilt-android-2.57.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/63fab82fd0aa1041632e4d4a4455536d/transformed/hilt-android-2.57.1/AndroidManifest.xml:18:3-42
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/a8d3fbd74aef80ea7f9d3e8333b2d0c9/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/a8d3fbd74aef80ea7f9d3e8333b2d0c9/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0cb69f9df162ed7eb45b69be7683317c/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0cb69f9df162ed7eb45b69be7683317c/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b39cca5aa646efcbd6ed1d8c02ece6e2/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b39cca5aa646efcbd6ed1d8c02ece6e2/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0b31f319d2866965e4fefe461d33381d/transformed/navigation-ui-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0b31f319d2866965e4fefe461d33381d/transformed/navigation-ui-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e19b581aa0971674ad9c8cbc8602742/transformed/navigation-ui-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e19b581aa0971674ad9c8cbc8602742/transformed/navigation-ui-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b9cf5d496298d648e168cade79fe11c5/transformed/navigation-fragment-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/b9cf5d496298d648e168cade79fe11c5/transformed/navigation-fragment-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1cf7c81fd2d853b4745229a7bff1f84b/transformed/navigation-fragment-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1cf7c81fd2d853b4745229a7bff1f84b/transformed/navigation-fragment-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-compose-widgets:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/b05948a093ac901fff7b30a58f334f58/transformed/maps-compose-widgets-6.12.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-compose-widgets:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/b05948a093ac901fff7b30a58f334f58/transformed/maps-compose-widgets-6.12.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-compose-utils:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/e4f97b8e0b9f54ce91d053c9508e20a3/transformed/maps-compose-utils-6.12.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:maps-compose-utils:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/e4f97b8e0b9f54ce91d053c9508e20a3/transformed/maps-compose-utils-6.12.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:maps-utils-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/706536ea9bd6ee4f83a6988f7d8dff67/transformed/maps-utils-ktx-5.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:maps-utils-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/706536ea9bd6ee4f83a6988f7d8dff67/transformed/maps-utils-ktx-5.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-video:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/66469a769aaa0dfbafc45b51ad87a61f/transformed/camera-video-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/66469a769aaa0dfbafc45b51ad87a61f/transformed/camera-video-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/b2a9c5211e4e275c67cec1ecce5f123f/transformed/camera-lifecycle-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/b2a9c5211e4e275c67cec1ecce5f123f/transformed/camera-lifecycle-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/7cc3c1cd41b0d4fbaa2811802404ace2/transformed/camera-view-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/7cc3c1cd41b0d4fbaa2811802404ace2/transformed/camera-view-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling-default-common:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/50b51119a92f68b76780a6c943deffd0/transformed/image-labeling-default-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling-default-common:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/50b51119a92f68b76780a6c943deffd0/transformed/image-labeling-default-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling-common:18.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8a66091a0a12e9a89dfb9c925ddb2d1/transformed/image-labeling-common-18.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:image-labeling-common:18.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8a66091a0a12e9a89dfb9c925ddb2d1/transformed/image-labeling-common-18.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.material:material:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/e2a4d0adbe18e5dcb92c506ab6ef2a22/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/e2a4d0adbe18e5dcb92c506ab6ef2a22/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/d88040f85b1fd89e45b9a9626945459e/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/d88040f85b1fd89e45b9a9626945459e/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/dbaf347d3ad94687d43d1c628e3dfd4d/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/dbaf347d3ad94687d43d1c628e3dfd4d/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/280085e5185f47551a0a720ad750af3d/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/skucius/.gradle/caches/8.13/transforms/280085e5185f47551a0a720ad750af3d/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/fa9548dfaceb2bbecefab7dd9fc365b5/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/fa9548dfaceb2bbecefab7dd9fc365b5/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/8be6b4dd2163f532b24fd032cf2f9959/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/skucius/.gradle/caches/8.13/transforms/8be6b4dd2163f532b24fd032cf2f9959/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.maps.android:maps-compose:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/72604a113ceabb180a518b142aee4ed4/transformed/maps-compose-6.12.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-compose:6.12.1] /Users/skucius/.gradle/caches/8.13/transforms/72604a113ceabb180a518b142aee4ed4/transformed/maps-compose-6.12.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.maps.android:maps-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/5f5696bd540a0c47e27ebabe57082de1/transformed/maps-ktx-5.2.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.maps.android:maps-ktx:5.2.0] /Users/skucius/.gradle/caches/8.13/transforms/5f5696bd540a0c47e27ebabe57082de1/transformed/maps-ktx-5.2.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:26:5-43
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:26:5-43
+MERGED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/4e8d7003d317d8482da3e5e505f27ab0/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/4e8d7003d317d8482da3e5e505f27ab0/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/6bcd1080b45cd23fc434886c6a8e7efb/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/6bcd1080b45cd23fc434886c6a8e7efb/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/skucius/.gradle/caches/8.13/transforms/e0d52b3e62d9627714487ceb65dff187/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/skucius/.gradle/caches/8.13/transforms/e0d52b3e62d9627714487ceb65dff187/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /Users/skucius/.gradle/caches/8.13/transforms/0309495199b74ba508e02e0ff69613d8/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] /Users/skucius/.gradle/caches/8.13/transforms/0309495199b74ba508e02e0ff69613d8/transformed/play-services-auth-base-18.0.10/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7555150529683079de0b98dcdc3f0ba8/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7555150529683079de0b98dcdc3f0ba8/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/skucius/.gradle/caches/8.13/transforms/86a312aa99882e8691708f6d6cd5025d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/skucius/.gradle/caches/8.13/transforms/86a312aa99882e8691708f6d6cd5025d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e85af5c85f75bbdb6b93b856bc915dc1/transformed/vision-interfaces-16.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e85af5c85f75bbdb6b93b856bc915dc1/transformed/vision-interfaces-16.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/skucius/.gradle/caches/8.13/transforms/f7fca9314c18b79a4a83d34cb88e7b71/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/skucius/.gradle/caches/8.13/transforms/f7fca9314c18b79a4a83d34cb88e7b71/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9c65fbf57d140b216992c1ea4f5a8d2d/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9c65fbf57d140b216992c1ea4f5a8d2d/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/7f56939c8fec22ddebb8ddf09feacbad/transformed/room-ktx-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/7f56939c8fec22ddebb8ddf09feacbad/transformed/room-ktx-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/b1349a29ec47d68791344da99ce00333/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/b1349a29ec47d68791344da99ce00333/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7a6575f616398956089816b661112f0b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/7a6575f616398956089816b661112f0b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/62a84f7291d85f5ba061cdbd859f1ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/62a84f7291d85f5ba061cdbd859f1ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8b149673f382c8da3f69ac32a317c86/transformed/loader-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/d8b149673f382c8da3f69ac32a317c86/transformed/loader-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/04c4767ea3b923c9dd8353c85ce99155/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/04c4767ea3b923c9dd8353c85ce99155/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e787fdba56444d1250238e51560e3bb4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/e787fdba56444d1250238e51560e3bb4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/0ad0adcf5155c0f4a9dd6f750d4888d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/0ad0adcf5155c0f4a9dd6f750d4888d4/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/e41c0b1705624541878a2945f5111118/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/e41c0b1705624541878a2945f5111118/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/6c10e41f2d7ddd7b0c64204f0683b660/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/6c10e41f2d7ddd7b0c64204f0683b660/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/5f8fe16eecafad1025cc3ea775239da7/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/5f8fe16eecafad1025cc3ea775239da7/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/80fb225183cd46d45a37f146f8afd9c5/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/80fb225183cd46d45a37f146f8afd9c5/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/495c27b23c35341891a05adfcf38a84c/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/495c27b23c35341891a05adfcf38a84c/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/skucius/.gradle/caches/8.13/transforms/2f1ba74d2a73cd732f6c5d1e5cdd282d/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/skucius/.gradle/caches/8.13/transforms/2f1ba74d2a73cd732f6c5d1e5cdd282d/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/b56c817f74b26723f8226f7358db8025/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/b56c817f74b26723f8226f7358db8025/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4d4d27c7ed4420957060078e4d2bd002/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4d4d27c7ed4420957060078e4d2bd002/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/dde4e3915992464c25e1572b13a6e2f6/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/dde4e3915992464c25e1572b13a6e2f6/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4222a6c6f6dd7632dcbe382103a1f63a/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4222a6c6f6dd7632dcbe382103a1f63a/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/06464e9bf83e2e9e9ea861e1de21dde3/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/06464e9bf83e2e9e9ea861e1de21dde3/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d40cb254706cdd452bb4c82be4f48cac/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d40cb254706cdd452bb4c82be4f48cac/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/723fbdb5178c58e9adcbe14275d20cbd/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/723fbdb5178c58e9adcbe14275d20cbd/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1882f99b90bdc3af39ad83a0121e4d5b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/1882f99b90bdc3af39ad83a0121e4d5b/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/74da7dd5482e44c32778b09e18233658/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/74da7dd5482e44c32778b09e18233658/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/81336314c411e15cd418ba74f15ab80e/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/81336314c411e15cd418ba74f15ab80e/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/aa962352ff122f66082dd11075e6e42c/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/aa962352ff122f66082dd11075e6e42c/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/e741c8ff01144a534b96c3cfa9f6a069/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/e741c8ff01144a534b96c3cfa9f6a069/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/7e0e1c38cb075f258ab37de9d160183d/transformed/lifecycle-viewmodel-savedstate-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/7e0e1c38cb075f258ab37de9d160183d/transformed/lifecycle-viewmodel-savedstate-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/01e37f21d2955a0fe6d42a475149d498/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/01e37f21d2955a0fe6d42a475149d498/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0a1e312739997b0aacfb0f965d562dd3/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/0a1e312739997b0aacfb0f965d562dd3/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/ec498acc6406913ee06907af6bbf0941/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/ec498acc6406913ee06907af6bbf0941/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/143e30bf68b6aa58f4b86c3b95847090/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/143e30bf68b6aa58f4b86c3b95847090/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/55216611d90fb4445a42ff3208fbb2c5/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/55216611d90fb4445a42ff3208fbb2c5/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/be99832b5d10cd77336f7365d526fc75/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/be99832b5d10cd77336f7365d526fc75/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/507b810d086f025541db25931809c461/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/507b810d086f025541db25931809c461/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/8cbb1194507331c97ddbd4956667a503/transformed/savedstate-ktx-1.3.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/8cbb1194507331c97ddbd4956667a503/transformed/savedstate-ktx-1.3.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/ed7ddae78f56071a642f4e9528c949ca/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/ed7ddae78f56071a642f4e9528c949ca/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/87cac526c81f59a8f75a09005bc55e48/transformed/savedstate-1.3.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.savedstate:savedstate:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/87cac526c81f59a8f75a09005bc55e48/transformed/savedstate-1.3.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.savedstate:savedstate-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/11bd76565a7a0c67c8c84e6744b1b324/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.3] /Users/skucius/.gradle/caches/8.13/transforms/11bd76565a7a0c67c8c84e6744b1b324/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/29eb2c280199321b0b945c412652bcb6/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/29eb2c280199321b0b945c412652bcb6/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/8667abd224ba7b3f7846a4036e84b2c6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/8667abd224ba7b3f7846a4036e84b2c6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/9e3352c4fc31b056b4425e6a8f79dc15/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/skucius/.gradle/caches/8.13/transforms/9e3352c4fc31b056b4425e6a8f79dc15/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/bb6835ef0b73693dd918143d18955c20/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/bb6835ef0b73693dd918143d18955c20/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/d27c10dbdf278a94dee5521be759aa60/transformed/material/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.9.2] /Users/skucius/.gradle/caches/8.13/transforms/d27c10dbdf278a94dee5521be759aa60/transformed/material/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/da517efeca372cdfb27b8f51a5be0c59/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/da517efeca372cdfb27b8f51a5be0c59/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/3dab2dd41634d08e44bdf5b5dba9662f/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/3dab2dd41634d08e44bdf5b5dba9662f/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/ab7311123bb3b296552984b05ec36643/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/ab7311123bb3b296552984b05ec36643/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/a9372574866bb36aabf8a189e6b938e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/a9372574866bb36aabf8a189e6b938e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/953cd8a04b0b3216baf635f667500128/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/953cd8a04b0b3216baf635f667500128/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/aa57773713093f8a8f284a23fb656fd0/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/aa57773713093f8a8f284a23fb656fd0/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/58b081cc3ac039484274a4eb2f77dbc8/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/58b081cc3ac039484274a4eb2f77dbc8/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/23184aaa7ffd88ba75a23c3826880924/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/23184aaa7ffd88ba75a23c3826880924/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/3e1859070100f0e03ea008c90b4d0928/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/3e1859070100f0e03ea008c90b4d0928/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/8223a709c522b6c77135ac3cdd0c1401/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/8223a709c522b6c77135ac3cdd0c1401/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/fdb4128b2ff596d05fe03af02a79d5bc/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/fdb4128b2ff596d05fe03af02a79d5bc/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e881c887586ecd0522a12f296477eda/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/2e881c887586ecd0522a12f296477eda/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/e11d3d614ed95e4128130558a25d78ee/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/e11d3d614ed95e4128130558a25d78ee/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d9014b513b149b6230eede938686d44b/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/d9014b513b149b6230eede938686d44b/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/85a9ac058f7a04d53ae3736cb665d284/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/85a9ac058f7a04d53ae3736cb665d284/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/dd582d598356d5f43b00a1bb62f42b7c/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/dd582d598356d5f43b00a1bb62f42b7c/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/4645743cc2e73f7fb7e68bd98c8dfff1/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/4645743cc2e73f7fb7e68bd98c8dfff1/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/bb5b231aed6de063f06c37d2bc5771a1/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/skucius/.gradle/caches/8.13/transforms/bb5b231aed6de063f06c37d2bc5771a1/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/skucius/.gradle/caches/8.13/transforms/0093898ed345f60157059b82c255aca9/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/skucius/.gradle/caches/8.13/transforms/0093898ed345f60157059b82c255aca9/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/48820001144d2d61b8b4ef9b6ea68292/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/skucius/.gradle/caches/8.13/transforms/48820001144d2d61b8b4ef9b6ea68292/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/31d0aeb35f160de56c3c3e37140d74f8/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/31d0aeb35f160de56c3c3e37140d74f8/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/c2f69eca8a05dbc6febc3be22b919b95/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/skucius/.gradle/caches/8.13/transforms/c2f69eca8a05dbc6febc3be22b919b95/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/a9212e7b9fe176b98922f45fb77a18f5/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/a9212e7b9fe176b98922f45fb77a18f5/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/185564ae84885004cdf67877585ea1a7/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/185564ae84885004cdf67877585ea1a7/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/f4e589cb93b26af9fafb1be436223d38/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/skucius/.gradle/caches/8.13/transforms/f4e589cb93b26af9fafb1be436223d38/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8eab73b160126d8ab4dcc80c6d421aa2/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8eab73b160126d8ab4dcc80c6d421aa2/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b9caac25dd4a9301f1d7de9e178e5794/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b9caac25dd4a9301f1d7de9e178e5794/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/bd0b3cff39375e334c3ff20a966ffea9/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/skucius/.gradle/caches/8.13/transforms/bd0b3cff39375e334c3ff20a966ffea9/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/c84b4e8ed24f2469ad622134f562f097/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/c84b4e8ed24f2469ad622134f562f097/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c0efd7e827543d9a8659e1c8f743e868/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c0efd7e827543d9a8659e1c8f743e868/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/skucius/.gradle/caches/8.13/transforms/653ec9400203e2555735b05d76805b52/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /Users/skucius/.gradle/caches/8.13/transforms/653ec9400203e2555735b05d76805b52/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8fbda962b7226e6435a085b4735e04ce/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /Users/skucius/.gradle/caches/8.13/transforms/8fbda962b7226e6435a085b4735e04ce/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/176f9567a84987cfdaf1cbcf1fe1eab1/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/176f9567a84987cfdaf1cbcf1fe1eab1/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/d849e36c9fbf88fad896bbb15bf47914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/d849e36c9fbf88fad896bbb15bf47914/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.databinding:viewbinding:8.8.2] /Users/skucius/.gradle/caches/8.13/transforms/9b6c43a6e7f8e7a28383f2be90575d8b/transformed/viewbinding-8.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.8.2] /Users/skucius/.gradle/caches/8.13/transforms/9b6c43a6e7f8e7a28383f2be90575d8b/transformed/viewbinding-8.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/bff6efbf2551374b26f1793d4d8c7c40/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/bff6efbf2551374b26f1793d4d8c7c40/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/skucius/.gradle/caches/8.13/transforms/ca2b652001b93924e3dc23f396ec1417/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/skucius/.gradle/caches/8.13/transforms/ca2b652001b93924e3dc23f396ec1417/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4716f52104bfff1d7e982214162351b8/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4716f52104bfff1d7e982214162351b8/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0d0da27f003e8e0580c8e453710641d8/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0d0da27f003e8e0580c8e453710641d8/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/89e2391a7f90bf0e945c6ee7ae77dff8/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/89e2391a7f90bf0e945c6ee7ae77dff8/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/c90e0f61f4cf1f28d06ec78ee9ca2f6b/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] /Users/skucius/.gradle/caches/8.13/transforms/c90e0f61f4cf1f28d06ec78ee9ca2f6b/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/774629949a8d2eefe89291525dd5c64f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/774629949a8d2eefe89291525dd5c64f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/skucius/.gradle/caches/8.13/transforms/90a8ae1f5467f4dde70445cb4b4a6f44/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/skucius/.gradle/caches/8.13/transforms/90a8ae1f5467f4dde70445cb4b4a6f44/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/cecd1b9d7ec7267bb17025c3fea15270/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/cecd1b9d7ec7267bb17025c3fea15270/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0dfc8c257371ffd527aa48132a517f3b/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/0dfc8c257371ffd527aa48132a517f3b/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/d195ac19c14b512cf98c40f871329dfa/transformed/dagger-lint-aar-2.57.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.57.1] /Users/skucius/.gradle/caches/8.13/transforms/d195ac19c14b512cf98c40f871329dfa/transformed/dagger-lint-aar-2.57.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/skucius/.gradle/caches/8.13/transforms/689ee770681daf03fe98a8e82ab38e0a/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /Users/skucius/.gradle/caches/8.13/transforms/689ee770681daf03fe98a8e82ab38e0a/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml
+meta-data#com.google.android.gms.version
+ADDED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:23:9-25:69
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:25:13-66
+	android:name
+		ADDED from [com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:24:13-58
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:31:17-103
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:11:9-17:19
+MERGED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:11:9-17:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:10:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:9:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.label.defaults.internal.BundledLabelRegistrar
+ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:12:17-132
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:20:5-78
+MERGED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:20:5-78
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:7:22-76
+meta-data#com.google.firebase.components:com.google.mlkit.vision.vkp.VkpRegistrar
+ADDED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:14:13-16:85
+	android:value
+		ADDED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:16:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:15:17-103
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:22:5-24:33
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:23:8-40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:24:8-31
+queries
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:27:5-30:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:29:7-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:29:16-59
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:7-86
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:59-83
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:21-58
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:10:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:9:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:12:17-119
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:70:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:25:13-74
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#pef.mendelu.ecoscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#pef.mendelu.ecoscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93

@@ -1,0 +1,521 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="pef.mendelu.ecoscan"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-feature
+11-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:5-85
+12        android:name="android.hardware.camera"
+12-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:19-57
+13        android:required="false" />
+13-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:5:58-82
+14
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:6:5-65
+15-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:6:22-62
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:7:5-79
+16-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:7:22-76
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:8:5-81
+17-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:8:22-78
+18    <uses-permission android:name="android.permission.INTERNET" />
+18-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:9:5-67
+18-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:9:22-64
+19
+20    <!-- For allowlist service -->
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->[com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:7:5-79
+21-->[com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:7:22-76
+22
+23    <uses-feature
+23-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:22:5-24:33
+24        android:glEsVersion="0x00020000"
+24-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:23:8-40
+25        android:required="true" />
+25-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:24:8-31
+26
+27    <queries>
+27-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:27:5-30:15
+28
+29        <!-- Needs to be explicitly declared on Android R+ -->
+30        <package android:name="com.google.android.apps.maps" />
+30-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:29:7-61
+30-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:29:16-59
+31    </queries>
+32
+33    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+33-->[com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+33-->[com.google.android.recaptcha:recaptcha:18.6.1] /Users/skucius/.gradle/caches/8.13/transforms/dca42ec6c7b4b540a3e0c328f9a690df/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+34
+35    <permission
+35-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+36        android:name="pef.mendelu.ecoscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="pef.mendelu.ecoscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+40
+41    <application
+41-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:11:5-37:19
+42        android:name="pef.mendelu.ecoscan.EcoScanApplication"
+42-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:12:9-43
+43        android:allowBackup="true"
+43-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:13:9-35
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.17.0] /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+45        android:dataExtractionRules="@xml/data_extraction_rules"
+45-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:14:9-65
+46        android:debuggable="true"
+47        android:extractNativeLibs="false"
+48        android:fullBackupContent="@xml/backup_rules"
+48-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:15:9-54
+49        android:icon="@mipmap/ic_launcher"
+49-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:16:9-43
+50        android:label="@string/app_name"
+50-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:17:9-41
+51        android:roundIcon="@mipmap/ic_launcher_round"
+51-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:18:9-54
+52        android:supportsRtl="true"
+52-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:19:9-35
+53        android:testOnly="true"
+54        android:theme="@style/Theme.EcoScan" >
+54-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:20:9-45
+55        <meta-data
+56            android:name="com.google.android.geo.API_KEY"
+56-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:23:13-58
+57            android:value="AIzaSyBe4ECJHQsHtQulAqZO4ajkNCx6-YeX4Ow" />
+57-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:24:13-44
+58
+59        <activity
+59-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:26:9-36:20
+60            android:name="pef.mendelu.ecoscan.MainActivity"
+60-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:27:13-41
+61            android:exported="true"
+61-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:28:13-36
+62            android:label="@string/app_name"
+62-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:29:13-45
+63            android:theme="@style/Theme.App.Starting" >
+63-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:30:13-54
+64            <intent-filter>
+64-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:31:13-35:29
+65                <action android:name="android.intent.action.MAIN" />
+65-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:32:17-69
+65-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:32:25-66
+66
+67                <category android:name="android.intent.category.LAUNCHER" />
+67-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:34:17-77
+67-->/Users/skucius/Desktop/VA2 GIT/app/src/main/AndroidManifest.xml:34:27-74
+68            </intent-filter>
+69        </activity>
+70
+71        <meta-data
+71-->[com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:23:9-25:69
+72            android:name="com.google.android.gms.version"
+72-->[com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:24:13-58
+73            android:value="@integer/google_play_services_version" />
+73-->[com.google.maps.android:android-maps-utils:3.19.0] /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/AndroidManifest.xml:25:13-66
+74
+75        <service
+75-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:24:9-33:19
+76            android:name="androidx.camera.core.impl.MetadataHolderService"
+76-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:25:13-75
+77            android:enabled="false"
+77-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:26:13-36
+78            android:exported="false" >
+78-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:27:13-37
+79            <meta-data
+79-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:30:13-32:89
+80                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+80-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:31:17-103
+81                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+81-->[androidx.camera:camera-camera2:1.4.1] /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/AndroidManifest.xml:32:17-86
+82        </service>
+83        <service
+83-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:8:9-14:19
+84            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+84-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:9:13-91
+85            android:directBootAware="true"
+85-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+86            android:exported="false" >
+86-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:10:13-37
+87            <meta-data
+87-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:11:13-13:85
+88                android:name="com.google.firebase.components:com.google.mlkit.vision.label.defaults.internal.BundledLabelRegistrar"
+88-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:12:17-132
+89                android:value="com.google.firebase.components.ComponentRegistrar" />
+89-->[com.google.mlkit:image-labeling:17.0.9] /Users/skucius/.gradle/caches/8.13/transforms/fe66aa5f830a02e8c841e0cd31c65a30/transformed/image-labeling-17.0.9/AndroidManifest.xml:13:17-82
+90            <meta-data
+90-->[com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:14:13-16:85
+91                android:name="com.google.firebase.components:com.google.mlkit.vision.vkp.VkpRegistrar"
+91-->[com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:15:17-103
+92                android:value="com.google.firebase.components.ComponentRegistrar" />
+92-->[com.google.mlkit:vision-internal-vkp:18.2.3] /Users/skucius/.gradle/caches/8.13/transforms/de6f8129857605ac617c82aeb1c6d7f5/transformed/vision-internal-vkp-18.2.3/AndroidManifest.xml:16:17-82
+93            <meta-data
+93-->[com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+94                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+94-->[com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+95                android:value="com.google.firebase.components.ComponentRegistrar" />
+95-->[com.google.mlkit:vision-common:17.3.0] /Users/skucius/.gradle/caches/8.13/transforms/2bd476e0643fce5d9d549e955d253175/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+96            <meta-data
+96-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+97                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+97-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+99        </service>
+100
+101        <provider
+101-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+102            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+102-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+103            android:authorities="pef.mendelu.ecoscan.mlkitinitprovider"
+103-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+104            android:exported="false"
+104-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+105            android:initOrder="99" /> <!-- Needs to be explicitly declared on P+ -->
+105-->[com.google.mlkit:common:18.11.0] /Users/skucius/.gradle/caches/8.13/transforms/a1306e7f5625af3b5ecae8081ef4ae31/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+106        <uses-library
+106-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:7-86
+107            android:name="org.apache.http.legacy"
+107-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:21-58
+108            android:required="false" />
+108-->[com.google.android.gms:play-services-maps:19.2.0] /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/AndroidManifest.xml:33:59-83
+109
+110        <service
+110-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:8:9-14:19
+111            android:name="com.google.firebase.components.ComponentDiscoveryService"
+111-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:9:13-84
+112            android:directBootAware="true"
+112-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+113            android:exported="false" >
+113-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:10:13-37
+114            <meta-data
+114-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:11:13-13:85
+115                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+115-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:12:17-119
+116                android:value="com.google.firebase.components.ComponentRegistrar" />
+116-->[com.google.firebase:firebase-auth-ktx:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/9df1dfe0c4168710edd3d82901209923/transformed/firebase-auth-ktx-23.2.0/AndroidManifest.xml:13:17-82
+117            <meta-data
+117-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:69:13-71:85
+118                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+118-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:70:17-109
+119                android:value="com.google.firebase.components.ComponentRegistrar" />
+119-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:71:17-82
+120            <meta-data
+120-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+121                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+121-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+122                android:value="com.google.firebase.components.ComponentRegistrar" />
+122-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/14c80862dcec37eb4bbcc8903fed55b5/transformed/firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+123            <meta-data
+123-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+124                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+124-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+125                android:value="com.google.firebase.components.ComponentRegistrar" />
+125-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+126        </service>
+127
+128        <activity
+128-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:29:9-46:20
+129            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+129-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:30:13-80
+130            android:excludeFromRecents="true"
+130-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:31:13-46
+131            android:exported="true"
+131-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:32:13-36
+132            android:launchMode="singleTask"
+132-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:33:13-44
+133            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+133-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:34:13-72
+134            <intent-filter>
+134-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:35:13-45:29
+135                <action android:name="android.intent.action.VIEW" />
+135-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:17-69
+135-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:25-66
+136
+137                <category android:name="android.intent.category.DEFAULT" />
+137-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:17-76
+137-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:27-73
+138                <category android:name="android.intent.category.BROWSABLE" />
+138-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:17-78
+138-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:27-75
+139
+140                <data
+140-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:41:17-44:51
+141                    android:host="firebase.auth"
+141-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:42:21-49
+142                    android:path="/"
+142-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:43:21-37
+143                    android:scheme="genericidp" />
+143-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:44:21-48
+144            </intent-filter>
+145        </activity>
+146        <activity
+146-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:47:9-64:20
+147            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+147-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:48:13-79
+148            android:excludeFromRecents="true"
+148-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:49:13-46
+149            android:exported="true"
+149-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:50:13-36
+150            android:launchMode="singleTask"
+150-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:51:13-44
+151            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+151-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:52:13-72
+152            <intent-filter>
+152-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:53:13-63:29
+153                <action android:name="android.intent.action.VIEW" />
+153-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:17-69
+153-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:36:25-66
+154
+155                <category android:name="android.intent.category.DEFAULT" />
+155-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:17-76
+155-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:38:27-73
+156                <category android:name="android.intent.category.BROWSABLE" />
+156-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:17-78
+156-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:39:27-75
+157
+158                <data
+158-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:41:17-44:51
+159                    android:host="firebase.auth"
+159-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:42:21-49
+160                    android:path="/"
+160-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:43:21-37
+161                    android:scheme="recaptcha" />
+161-->[com.google.firebase:firebase-auth:23.2.0] /Users/skucius/.gradle/caches/8.13/transforms/b6cb6785e8b07ef3c0baf169cb971af1/transformed/firebase-auth-23.2.0/AndroidManifest.xml:44:21-48
+162            </intent-filter>
+163        </activity>
+164
+165        <service
+165-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+166            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+166-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+167            android:enabled="true"
+167-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+168            android:exported="false" >
+168-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+169            <meta-data
+169-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+170                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+170-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+171                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+171-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+172        </service>
+173
+174        <activity
+174-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+175            android:name="androidx.credentials.playservices.HiddenActivity"
+175-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+176            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+176-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+177            android:enabled="true"
+177-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+178            android:exported="false"
+178-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+179            android:fitsSystemWindows="true"
+179-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+180            android:theme="@style/Theme.Hidden" >
+180-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+181        </activity>
+182        <activity
+182-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:23:9-27:75
+183            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+183-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:24:13-93
+184            android:excludeFromRecents="true"
+184-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:25:13-46
+185            android:exported="false"
+185-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:26:13-37
+186            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+186-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:27:13-72
+187        <!--
+188            Service handling Google Sign-In user revocation. For apps that do not integrate with
+189            Google Sign-In, this service will never be started.
+190        -->
+191        <service
+191-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:33:9-37:51
+192            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+192-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:34:13-89
+193            android:exported="true"
+193-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:35:13-36
+194            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+194-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:36:13-107
+195            android:visibleToInstantApps="true" />
+195-->[com.google.android.gms:play-services-auth:21.3.0] /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/AndroidManifest.xml:37:13-48
+196
+197        <activity
+197-->[com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+198            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+198-->[com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+199            android:exported="false"
+199-->[com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+200            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+200-->[com.google.android.gms:play-services-base:18.5.0] /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+201
+202        <provider
+202-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+203            android:name="com.google.firebase.provider.FirebaseInitProvider"
+203-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+204            android:authorities="pef.mendelu.ecoscan.firebaseinitprovider"
+204-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+205            android:directBootAware="true"
+205-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+206            android:exported="false"
+206-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+207            android:initOrder="100" />
+207-->[com.google.firebase:firebase-common:21.0.0] /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+208
+209        <service
+209-->[androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+210            android:name="androidx.room.MultiInstanceInvalidationService"
+210-->[androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:25:13-74
+211            android:directBootAware="true"
+211-->[androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:26:13-43
+212            android:exported="false" />
+212-->[androidx.room:room-runtime-android:2.8.3] /Users/skucius/.gradle/caches/8.13/transforms/99f31d64b9ad225b5c07244a599d7c1b/transformed/room-runtime/AndroidManifest.xml:27:13-37
+213
+214        <activity
+214-->[androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:23:9-26:79
+215            android:name="androidx.activity.ComponentActivity"
+215-->[androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:24:13-63
+216            android:exported="true"
+216-->[androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:25:13-36
+217            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+217-->[androidx.compose.ui:ui-test-manifest:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/AndroidManifest.xml:26:13-76
+218
+219        <provider
+219-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+220            android:name="androidx.startup.InitializationProvider"
+220-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+221            android:authorities="pef.mendelu.ecoscan.androidx-startup"
+221-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+222            android:exported="false" >
+222-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+223            <meta-data
+223-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+224                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+224-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+225                android:value="androidx.startup" />
+225-->[androidx.emoji2:emoji2:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+226            <meta-data
+226-->[androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+227                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+227-->[androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+228                android:value="androidx.startup" />
+228-->[androidx.lifecycle:lifecycle-process:2.9.4] /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+229            <meta-data
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+230                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+230-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+231                android:value="androidx.startup" />
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+232        </provider>
+233
+234        <activity
+234-->[androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+235            android:name="androidx.compose.ui.tooling.PreviewActivity"
+235-->[androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+236            android:exported="true" />
+236-->[androidx.compose.ui:ui-tooling-android:1.9.4] /Users/skucius/.gradle/caches/8.13/transforms/80e923c4bd239824fa3e8b4bcf5aa7fd/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+237
+238        <uses-library
+238-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+239            android:name="androidx.window.extensions"
+239-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+240            android:required="false" />
+240-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+241        <uses-library
+241-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+242            android:name="androidx.window.sidecar"
+242-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+243            android:required="false" />
+243-->[androidx.window:window:1.0.0] /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+244
+245        <receiver
+245-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+246            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+246-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+247            android:directBootAware="false"
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+248            android:enabled="true"
+248-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+249            android:exported="true"
+249-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+250            android:permission="android.permission.DUMP" >
+250-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+251            <intent-filter>
+251-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+252                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+252-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+252-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+253            </intent-filter>
+254            <intent-filter>
+254-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+255                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+255-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+255-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+256            </intent-filter>
+257            <intent-filter>
+257-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+258                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+258-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+258-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+259            </intent-filter>
+260            <intent-filter>
+260-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+261                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+261-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+261-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+262            </intent-filter>
+263        </receiver>
+264
+265        <service
+265-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+266            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+266-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+267            android:exported="false" >
+267-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+268            <meta-data
+268-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+269                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+269-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+270                android:value="cct" />
+270-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/skucius/.gradle/caches/8.13/transforms/3919f2aed6c875afd81922c8d3f00944/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+271        </service>
+272        <service
+272-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+273            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+273-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+274            android:exported="false"
+274-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+275            android:permission="android.permission.BIND_JOB_SERVICE" >
+275-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+276        </service>
+277
+278        <receiver
+278-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+279            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+279-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
+280            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+280-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/skucius/.gradle/caches/8.13/transforms/c9bef061d3a95e28b99237d19370d8a6/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+281        <activity
+281-->[com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+282            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+282-->[com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
+283            android:exported="false"
+283-->[com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+284            android:stateNotNeeded="true"
+284-->[com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+285            android:theme="@style/Theme.PlayCore.Transparent" />
+285-->[com.google.android.play:core-common:2.0.3] /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+286    </application>
+287
+288</manifest>

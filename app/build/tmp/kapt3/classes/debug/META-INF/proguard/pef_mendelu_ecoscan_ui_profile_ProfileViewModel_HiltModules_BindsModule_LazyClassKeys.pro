@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class pef.mendelu.ecoscan.ui.profile.ProfileViewModel

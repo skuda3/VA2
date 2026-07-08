@@ -1,0 +1,91 @@
+pef.mendelu.ecoscan.app-lifecycle-viewmodel-savedstate-release-0 /Users/skucius/.gradle/caches/8.13/transforms/01e37f21d2955a0fe6d42a475149d498/transformed/lifecycle-viewmodel-savedstate-release/res
+pef.mendelu.ecoscan.app-credentials-play-services-auth-1.2.0-rc01-1 /Users/skucius/.gradle/caches/8.13/transforms/034dc8e9eb03c13c0f766e80a7dd33b1/transformed/credentials-play-services-auth-1.2.0-rc01/res
+pef.mendelu.ecoscan.app-slidingpanelayout-1.2.0-2 /Users/skucius/.gradle/caches/8.13/transforms/04c4767ea3b923c9dd8353c85ce99155/transformed/slidingpanelayout-1.2.0/res
+pef.mendelu.ecoscan.app-hilt-navigation-compose-1.3.0-3 /Users/skucius/.gradle/caches/8.13/transforms/09762f5e9c449e3191e1af57c7397e0e/transformed/hilt-navigation-compose-1.3.0/res
+pef.mendelu.ecoscan.app-drawerlayout-1.1.1-4 /Users/skucius/.gradle/caches/8.13/transforms/0ad0adcf5155c0f4a9dd6f750d4888d4/transformed/drawerlayout-1.1.1/res
+pef.mendelu.ecoscan.app-navigation-ui-2.9.4-5 /Users/skucius/.gradle/caches/8.13/transforms/0b31f319d2866965e4fefe461d33381d/transformed/navigation-ui-2.9.4/res
+pef.mendelu.ecoscan.app-navigation-common-release-6 /Users/skucius/.gradle/caches/8.13/transforms/0cb69f9df162ed7eb45b69be7683317c/transformed/navigation-common-release/res
+pef.mendelu.ecoscan.app-cardview-1.0.0-7 /Users/skucius/.gradle/caches/8.13/transforms/0d0da27f003e8e0580c8e453710641d8/transformed/cardview-1.0.0/res
+pef.mendelu.ecoscan.app-savedstate-release-8 /Users/skucius/.gradle/caches/8.13/transforms/11bd76565a7a0c67c8c84e6744b1b324/transformed/savedstate-release/res
+pef.mendelu.ecoscan.app-core-ktx-1.17.0-9 /Users/skucius/.gradle/caches/8.13/transforms/185564ae84885004cdf67877585ea1a7/transformed/core-ktx-1.17.0/res
+pef.mendelu.ecoscan.app-navigation-fragment-2.9.4-10 /Users/skucius/.gradle/caches/8.13/transforms/1cf7c81fd2d853b4745229a7bff1f84b/transformed/navigation-fragment-2.9.4/res
+pef.mendelu.ecoscan.app-camera-core-1.4.1-11 /Users/skucius/.gradle/caches/8.13/transforms/1db2bf57774d985b61c507ec0b05958a/transformed/camera-core-1.4.1/res
+pef.mendelu.ecoscan.app-emoji2-1.4.0-12 /Users/skucius/.gradle/caches/8.13/transforms/1e5a2b0f0114ef4416e604e62e304d49/transformed/emoji2-1.4.0/res
+pef.mendelu.ecoscan.app-lifecycle-runtime-release-13 /Users/skucius/.gradle/caches/8.13/transforms/23184aaa7ffd88ba75a23c3826880924/transformed/lifecycle-runtime-release/res
+pef.mendelu.ecoscan.app-firebase-common-21.0.0-14 /Users/skucius/.gradle/caches/8.13/transforms/2570ec625158c444670cd218a74802a3/transformed/firebase-common-21.0.0/res
+pef.mendelu.ecoscan.app-coil-base-2.7.0-15 /Users/skucius/.gradle/caches/8.13/transforms/280085e5185f47551a0a720ad750af3d/transformed/coil-base-2.7.0/res
+pef.mendelu.ecoscan.app-lifecycle-viewmodel-compose-release-16 /Users/skucius/.gradle/caches/8.13/transforms/29eb2c280199321b0b945c412652bcb6/transformed/lifecycle-viewmodel-compose-release/res
+pef.mendelu.ecoscan.app-navigation-ui-ktx-2.9.4-17 /Users/skucius/.gradle/caches/8.13/transforms/2e19b581aa0971674ad9c8cbc8602742/transformed/navigation-ui-ktx-2.9.4/res
+pef.mendelu.ecoscan.app-lifecycle-livedata-core-ktx-2.9.4-18 /Users/skucius/.gradle/caches/8.13/transforms/2e881c887586ecd0522a12f296477eda/transformed/lifecycle-livedata-core-ktx-2.9.4/res
+pef.mendelu.ecoscan.app-activity-1.11.0-19 /Users/skucius/.gradle/caches/8.13/transforms/31d0aeb35f160de56c3c3e37140d74f8/transformed/activity-1.11.0/res
+pef.mendelu.ecoscan.app-transition-1.4.1-20 /Users/skucius/.gradle/caches/8.13/transforms/3dab2dd41634d08e44bdf5b5dba9662f/transformed/transition-1.4.1/res
+pef.mendelu.ecoscan.app-lifecycle-livedata-core-2.9.4-21 /Users/skucius/.gradle/caches/8.13/transforms/3e1859070100f0e03ea008c90b4d0928/transformed/lifecycle-livedata-core-2.9.4/res
+pef.mendelu.ecoscan.app-datastore-release-22 /Users/skucius/.gradle/caches/8.13/transforms/4645743cc2e73f7fb7e68bd98c8dfff1/transformed/datastore-release/res
+pef.mendelu.ecoscan.app-lifecycle-process-2.9.4-23 /Users/skucius/.gradle/caches/8.13/transforms/4875e2df1040bd21e3df0b00e42ce2a3/transformed/lifecycle-process-2.9.4/res
+pef.mendelu.ecoscan.app-fragment-1.6.2-24 /Users/skucius/.gradle/caches/8.13/transforms/48820001144d2d61b8b4ef9b6ea68292/transformed/fragment-1.6.2/res
+pef.mendelu.ecoscan.app-material3-25 /Users/skucius/.gradle/caches/8.13/transforms/495c27b23c35341891a05adfcf38a84c/transformed/material3/res
+pef.mendelu.ecoscan.app-window-1.0.0-26 /Users/skucius/.gradle/caches/8.13/transforms/4a7f433b151dbd0635db976d0948bbc3/transformed/window-1.0.0/res
+pef.mendelu.ecoscan.app-core-1.17.0-27 /Users/skucius/.gradle/caches/8.13/transforms/4b8071e92d94606f18a62c76634569c0/transformed/core-1.17.0/res
+pef.mendelu.ecoscan.app-play-services-maps-19.2.0-28 /Users/skucius/.gradle/caches/8.13/transforms/4ba050224e875c9152dc2964e9f46727/transformed/play-services-maps-19.2.0/res
+pef.mendelu.ecoscan.app-profileinstaller-1.4.0-29 /Users/skucius/.gradle/caches/8.13/transforms/4d5df68e66f4382bdadd776feaf5ab7e/transformed/profileinstaller-1.4.0/res
+pef.mendelu.ecoscan.app-credentials-1.2.0-rc01-30 /Users/skucius/.gradle/caches/8.13/transforms/4e8d7003d317d8482da3e5e505f27ab0/transformed/credentials-1.2.0-rc01/res
+pef.mendelu.ecoscan.app-activity-ktx-1.11.0-31 /Users/skucius/.gradle/caches/8.13/transforms/507b810d086f025541db25931809c461/transformed/activity-ktx-1.11.0/res
+pef.mendelu.ecoscan.app-ui-test-manifest-1.9.4-32 /Users/skucius/.gradle/caches/8.13/transforms/5759569f343b563bec8a95f3ec24a635/transformed/ui-test-manifest-1.9.4/res
+pef.mendelu.ecoscan.app-graphics-path-1.0.1-33 /Users/skucius/.gradle/caches/8.13/transforms/58b081cc3ac039484274a4eb2f77dbc8/transformed/graphics-path-1.0.1/res
+pef.mendelu.ecoscan.app-constraintlayout-2.0.1-34 /Users/skucius/.gradle/caches/8.13/transforms/5ed926c28b74e20649f1706858e67e97/transformed/constraintlayout-2.0.1/res
+pef.mendelu.ecoscan.app-recyclerview-1.1.0-35 /Users/skucius/.gradle/caches/8.13/transforms/5f8fe16eecafad1025cc3ea775239da7/transformed/recyclerview-1.1.0/res
+pef.mendelu.ecoscan.app-camera-video-1.4.1-36 /Users/skucius/.gradle/caches/8.13/transforms/66469a769aaa0dfbafc45b51ad87a61f/transformed/camera-video-1.4.1/res
+pef.mendelu.ecoscan.app-viewpager2-1.0.0-37 /Users/skucius/.gradle/caches/8.13/transforms/6c10e41f2d7ddd7b0c64204f0683b660/transformed/viewpager2-1.0.0/res
+pef.mendelu.ecoscan.app-maps-compose-6.12.1-38 /Users/skucius/.gradle/caches/8.13/transforms/72604a113ceabb180a518b142aee4ed4/transformed/maps-compose-6.12.1/res
+pef.mendelu.ecoscan.app-ui-graphics-release-39 /Users/skucius/.gradle/caches/8.13/transforms/74da7dd5482e44c32778b09e18233658/transformed/ui-graphics-release/res
+pef.mendelu.ecoscan.app-camera-view-1.4.1-40 /Users/skucius/.gradle/caches/8.13/transforms/7cc3c1cd41b0d4fbaa2811802404ace2/transformed/camera-view-1.4.1/res
+pef.mendelu.ecoscan.app-room-ktx-2.8.3-41 /Users/skucius/.gradle/caches/8.13/transforms/7f56939c8fec22ddebb8ddf09feacbad/transformed/room-ktx-2.8.3/res
+pef.mendelu.ecoscan.app-lifecycle-viewmodel-ktx-2.9.4-42 /Users/skucius/.gradle/caches/8.13/transforms/8223a709c522b6c77135ac3cdd0c1401/transformed/lifecycle-viewmodel-ktx-2.9.4/res
+pef.mendelu.ecoscan.app-material-icons-extended-release-43 /Users/skucius/.gradle/caches/8.13/transforms/8667abd224ba7b3f7846a4036e84b2c6/transformed/material-icons-extended-release/res
+pef.mendelu.ecoscan.app-appcompat-1.7.1-44 /Users/skucius/.gradle/caches/8.13/transforms/8be6b4dd2163f532b24fd032cf2f9959/transformed/appcompat-1.7.1/res
+pef.mendelu.ecoscan.app-savedstate-ktx-1.3.3-45 /Users/skucius/.gradle/caches/8.13/transforms/8cbb1194507331c97ddbd4956667a503/transformed/savedstate-ktx-1.3.3/res
+pef.mendelu.ecoscan.app-browser-1.4.0-46 /Users/skucius/.gradle/caches/8.13/transforms/953cd8a04b0b3216baf635f667500128/transformed/browser-1.4.0/res
+pef.mendelu.ecoscan.app-material-icons-core-release-47 /Users/skucius/.gradle/caches/8.13/transforms/9e3352c4fc31b056b4425e6a8f79dc15/transformed/material-icons-core-release/res
+pef.mendelu.ecoscan.app-play-services-auth-21.3.0-48 /Users/skucius/.gradle/caches/8.13/transforms/9f675f6a94764bf776f3e2702157163b/transformed/play-services-auth-21.3.0/res
+pef.mendelu.ecoscan.app-navigation-runtime-release-49 /Users/skucius/.gradle/caches/8.13/transforms/a8d3fbd74aef80ea7f9d3e8333b2d0c9/transformed/navigation-runtime-release/res
+pef.mendelu.ecoscan.app-customview-poolingcontainer-1.0.0-50 /Users/skucius/.gradle/caches/8.13/transforms/a9212e7b9fe176b98922f45fb77a18f5/transformed/customview-poolingcontainer-1.0.0/res
+pef.mendelu.ecoscan.app-play-services-basement-18.4.0-51 /Users/skucius/.gradle/caches/8.13/transforms/ab83993166fd9dbee88fe123bea96ef9/transformed/play-services-basement-18.4.0/res
+pef.mendelu.ecoscan.app-fragment-ktx-1.6.2-52 /Users/skucius/.gradle/caches/8.13/transforms/b1349a29ec47d68791344da99ce00333/transformed/fragment-ktx-1.6.2/res
+pef.mendelu.ecoscan.app-camera-lifecycle-1.4.1-53 /Users/skucius/.gradle/caches/8.13/transforms/b2a9c5211e4e275c67cec1ecce5f123f/transformed/camera-lifecycle-1.4.1/res
+pef.mendelu.ecoscan.app-navigation-compose-release-54 /Users/skucius/.gradle/caches/8.13/transforms/b39cca5aa646efcbd6ed1d8c02ece6e2/transformed/navigation-compose-release/res
+pef.mendelu.ecoscan.app-tracing-1.2.0-55 /Users/skucius/.gradle/caches/8.13/transforms/b9caac25dd4a9301f1d7de9e178e5794/transformed/tracing-1.2.0/res
+pef.mendelu.ecoscan.app-navigation-fragment-ktx-2.9.4-56 /Users/skucius/.gradle/caches/8.13/transforms/b9cf5d496298d648e168cade79fe11c5/transformed/navigation-fragment-ktx-2.9.4/res
+pef.mendelu.ecoscan.app-datastore-preferences-release-57 /Users/skucius/.gradle/caches/8.13/transforms/bb5b231aed6de063f06c37d2bc5771a1/transformed/datastore-preferences-release/res
+pef.mendelu.ecoscan.app-ui-release-58 /Users/skucius/.gradle/caches/8.13/transforms/bb6835ef0b73693dd918143d18955c20/transformed/ui-release/res
+pef.mendelu.ecoscan.app-hilt-lifecycle-viewmodel-compose-1.3.0-59 /Users/skucius/.gradle/caches/8.13/transforms/bc620d1767795ecdc6d49c42c40cf959/transformed/hilt-lifecycle-viewmodel-compose-1.3.0/res
+pef.mendelu.ecoscan.app-tracing-ktx-1.2.0-60 /Users/skucius/.gradle/caches/8.13/transforms/bd0b3cff39375e334c3ff20a966ffea9/transformed/tracing-ktx-1.2.0/res
+pef.mendelu.ecoscan.app-play-services-base-18.5.0-61 /Users/skucius/.gradle/caches/8.13/transforms/c01c6900df396c7d705eb87fe63919ac/transformed/play-services-base-18.5.0/res
+pef.mendelu.ecoscan.app-annotation-experimental-1.5.0-62 /Users/skucius/.gradle/caches/8.13/transforms/c0efd7e827543d9a8659e1c8f743e868/transformed/annotation-experimental-1.5.0/res
+pef.mendelu.ecoscan.app-activity-compose-1.11.0-63 /Users/skucius/.gradle/caches/8.13/transforms/c2f69eca8a05dbc6febc3be22b919b95/transformed/activity-compose-1.11.0/res
+pef.mendelu.ecoscan.app-core-viewtree-1.0.0-64 /Users/skucius/.gradle/caches/8.13/transforms/c84b4e8ed24f2469ad622134f562f097/transformed/core-viewtree-1.0.0/res
+pef.mendelu.ecoscan.app-core-runtime-2.2.0-65 /Users/skucius/.gradle/caches/8.13/transforms/ca2b652001b93924e3dc23f396ec1417/transformed/core-runtime-2.2.0/res
+pef.mendelu.ecoscan.app-material-66 /Users/skucius/.gradle/caches/8.13/transforms/d27c10dbdf278a94dee5521be759aa60/transformed/material/res
+pef.mendelu.ecoscan.app-lifecycle-runtime-compose-release-67 /Users/skucius/.gradle/caches/8.13/transforms/d9014b513b149b6230eede938686d44b/transformed/lifecycle-runtime-compose-release/res
+pef.mendelu.ecoscan.app-foundation-release-68 /Users/skucius/.gradle/caches/8.13/transforms/da517efeca372cdfb27b8f51a5be0c59/transformed/foundation-release/res
+pef.mendelu.ecoscan.app-datastore-core-release-69 /Users/skucius/.gradle/caches/8.13/transforms/dd582d598356d5f43b00a1bb62f42b7c/transformed/datastore-core-release/res
+pef.mendelu.ecoscan.app-hilt-lifecycle-viewmodel-1.3.0-70 /Users/skucius/.gradle/caches/8.13/transforms/de67a4f8ceb9400291453c57ec6a0aea/transformed/hilt-lifecycle-viewmodel-1.3.0/res
+pef.mendelu.ecoscan.app-lifecycle-livedata-2.9.4-71 /Users/skucius/.gradle/caches/8.13/transforms/e11d3d614ed95e4128130558a25d78ee/transformed/lifecycle-livedata-2.9.4/res
+pef.mendelu.ecoscan.app-core-common-2.0.3-72 /Users/skucius/.gradle/caches/8.13/transforms/e63723dcac7d0c327c917ec897c5c46e/transformed/core-common-2.0.3/res
+pef.mendelu.ecoscan.app-emoji2-views-helper-1.4.0-73 /Users/skucius/.gradle/caches/8.13/transforms/e741c8ff01144a534b96c3cfa9f6a069/transformed/emoji2-views-helper-1.4.0/res
+pef.mendelu.ecoscan.app-coordinatorlayout-1.1.0-74 /Users/skucius/.gradle/caches/8.13/transforms/e787fdba56444d1250238e51560e3bb4/transformed/coordinatorlayout-1.1.0/res
+pef.mendelu.ecoscan.app-lifecycle-viewmodel-release-75 /Users/skucius/.gradle/caches/8.13/transforms/ec498acc6406913ee06907af6bbf0941/transformed/lifecycle-viewmodel-release/res
+pef.mendelu.ecoscan.app-material-1.4.0-76 /Users/skucius/.gradle/caches/8.13/transforms/eef2f95c5e4a4339d33c6149c3344174/transformed/material-1.4.0/res
+pef.mendelu.ecoscan.app-core-splashscreen-1.0.1-77 /Users/skucius/.gradle/caches/8.13/transforms/f4e589cb93b26af9fafb1be436223d38/transformed/core-splashscreen-1.0.1/res
+pef.mendelu.ecoscan.app-startup-runtime-1.1.1-78 /Users/skucius/.gradle/caches/8.13/transforms/f7220d07d39f007001f0b07320dcf0d8/transformed/startup-runtime-1.1.1/res
+pef.mendelu.ecoscan.app-android-maps-utils-3.19.0-79 /Users/skucius/.gradle/caches/8.13/transforms/f91cd10be58e19a1002cef958f8fdf67/transformed/android-maps-utils-3.19.0/res
+pef.mendelu.ecoscan.app-camera-camera2-1.4.1-80 /Users/skucius/.gradle/caches/8.13/transforms/fa42083227304c7d5dd9206c48396f22/transformed/camera-camera2-1.4.1/res
+pef.mendelu.ecoscan.app-appcompat-resources-1.7.1-81 /Users/skucius/.gradle/caches/8.13/transforms/fa9548dfaceb2bbecefab7dd9fc365b5/transformed/appcompat-resources-1.7.1/res
+pef.mendelu.ecoscan.app-lifecycle-livedata-ktx-2.9.4-82 /Users/skucius/.gradle/caches/8.13/transforms/fdb4128b2ff596d05fe03af02a79d5bc/transformed/lifecycle-livedata-ktx-2.9.4/res
+pef.mendelu.ecoscan.app-pngs-83 /Users/skucius/Desktop/VA2 GIT/app/build/generated/res/pngs/debug
+pef.mendelu.ecoscan.app-res-84 /Users/skucius/Desktop/VA2 GIT/app/build/generated/res/processDebugGoogleServices
+pef.mendelu.ecoscan.app-resValues-85 /Users/skucius/Desktop/VA2 GIT/app/build/generated/res/resValues/debug
+pef.mendelu.ecoscan.app-packageDebugResources-86 /Users/skucius/Desktop/VA2 GIT/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+pef.mendelu.ecoscan.app-packageDebugResources-87 /Users/skucius/Desktop/VA2 GIT/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+pef.mendelu.ecoscan.app-debug-88 /Users/skucius/Desktop/VA2 GIT/app/build/intermediates/merged_res/debug/mergeDebugResources
+pef.mendelu.ecoscan.app-debug-89 /Users/skucius/Desktop/VA2 GIT/app/src/debug/res
+pef.mendelu.ecoscan.app-main-90 /Users/skucius/Desktop/VA2 GIT/app/src/main/res
